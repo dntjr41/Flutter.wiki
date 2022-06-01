@@ -3,7 +3,7 @@
 
 * ### [Graduation Project Proposal(Youtube) - Re:Mind](https://youtu.be/V59beXzW11Y)
 * ### [Graduation Project Implementation(Youtube) - Re:Mind](https://youtu.be/JECVPx8Vpys)
-* ### [Graduation Project Final(Youtube) - Re:Mind]()
+* ### [Graduation Project Final(Youtube) - Re:Mind](https://www.youtube.com/watch?v=KEYO8e3j9Ek)
 
 ***
 In order to use Re:Mind's Service, the Flask model must be installed in addition to the Flutter. <br>
@@ -138,7 +138,7 @@ flutter:
 # 5. Demo Video
 | GIF(Without Audio) | MP4(With Audio) |
 | ------------------ | --------------- |
-| 파일 넣기 | 파일 넣기 |
+| https://user-images.githubusercontent.com/67234937/171351265-2f013a6e-5ee5-4cb3-ab93-6040c5d273dd.mp4 | https://user-images.githubusercontent.com/67234937/171351294-b8326a2a-9cfa-44c6-96f9-e11db400b593.mp4 |
 
 ***
 # 6. Role
